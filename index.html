@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<!--
-=====================================================================
+<!--Line no.294 commented and to hide/disable Button "Pay by UPI app"in Line no. 46 Padding changed 14-26px to 10-16px
+Line no. 292 (PROMO_CODES Label) and 382 (PROMO_CODES %) ,Line no.299 to 303 comment out to hide/disable upi buttons and Line no.505 comment out to block "upiany"  
  DIGITAL EXPRESS - WHAT TO EDIT (search for "EDIT HERE" in this file)
  1) Pay-by-UPI-app ID ........ CONFIG.UPI_ID            (inside <script>, top)
  2) Scan-QR-code UPI ID ...... CONFIG.QR_UPI_ID         (inside <script>, top)
@@ -43,7 +43,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .links a{text-decoration:none;font-size:.95rem;opacity:.85}.links a:hover{opacity:1}
 .icon-btn{background:none;border:1px solid #ffffff44;color:#fff;border-radius:8px;width:38px;height:38px;cursor:pointer;font-size:1rem}
 #burger{display:none}
-.btn{display:inline-block;background:var(--signal);color:#10223A;font-weight:700;padding:14px 26px;border-radius:10px;border:0;cursor:pointer;text-decoration:none;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn{display:inline-block;background:var(--signal);color:#10223A;font-weight:700;padding:10px 16px;border-radius:10px;border:0;cursor:pointer;text-decoration:none;font-size:1rem;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .btn.sm{padding:9px 16px;font-size:.9rem}
@@ -174,7 +174,7 @@ footer .grid{grid-template-columns:1fr 1fr}.plan.best{transform:none}
 <section class="hero">
 <div class="wrap">
 <div>
-<span class="tag">🚆 New title"" added this month</span>
+<span class="tag">🚆 New title 👆 available in Hindi and English,added this month</span>
 <h1>Read it today. Not next week.</h1>
 <p>Digital Express delivers well-made ebooks to your inbox in under a minute: self-help, kids' coloring books, business and creative guides. Pay once, keep forever.</p>
 <div class="cta-row"><a class="btn" href="#pricing">Get the bundle – 40% off</a><a class="btn ghost" href="#preview">Read a free chapter</a></div>
@@ -289,18 +289,18 @@ footer .grid{grid-template-columns:1fr 1fr}.plan.best{transform:none}
 <label for="cn">Full name</label><input id="cn" autocomplete="name">
 <label for="ce">Email (we send your invoice here)</label><input id="ce" type="email" autocomplete="email">
 <label for="cw">WhatsApp number (we send your unlock code and invoice here)</label><input id="cw" type="tel" inputmode="numeric" placeholder="e.g. 9876543210" autocomplete="tel">
-<label for="cc">Promo code (try EXPRESS25)</label><input id="cc" autocomplete="off">
+<label for="cc">Promo code (try EXPRESS15)</label><input id="cc" autocomplete="off">
 <div class="paytabs" role="tablist">
-<button type="button" class="chip on" data-pm="upi">Pay by UPI app</button>
+<!--<button type="button" class="chip on" data-pm="upi">Pay by UPI app</button>-->
 <button type="button" class="chip" data-pm="qr">Scan QR to pay</button></div>
 <p class="msg" id="cmsg" style="color:var(--red)"></p>
-<div id="pm-upi">
-<button type="button" class="btn" style="width:100%" id="upiAny">Pay <span id="upiAmt">₹0</span> with any UPI app</button>
-<div class="apps">
+ <div id="pm-upi">
+ <button type="button" class="btn" style="width:100%" id="upiAny">⬆️<br>Click the Button SCAN & pay<span id="upiAmt">₹0</span> with any UPI app</button>
+<!--<div class="apps">
 <button type="button" data-app="tez://upi/pay?">Google Pay</button>
 <button type="button" data-app="phonepe://pay?">PhonePe</button>
 <button type="button" data-app="paytmmp://pay?">Paytm</button>
-<button type="button" data-app="upi://pay?">BHIM / Other</button></div>
+<button type="button" data-app="upi://pay?">BHIM / Other</button></div>-->
 <p class="small">Works on phones with a UPI app installed. On a computer, use “Scan QR to pay”.</p></div>
 <div id="pm-qr" class="hide" style="text-align:center">
 <div class="qrbox" id="qr" aria-label="UPI payment QR code"></div>
@@ -353,22 +353,22 @@ const CONFIG={
         file  : DOWNLOAD LINK of the ebook   type : "pdf", "epub" or "zip" (must match the real file) */
   EBOOKS:[
     //{category:"Self-help", title:"The 5 AM Reset",         price:499, oldPrice:799, color:"#0F8B8D", cover:"", file:"https://example.com/the-5-am-reset.pdf", type:"pdf"},
-    {category:"Kids Learning", title:"Arctic Animals Coloring Book",         price:299, oldPrice:699, color:"#0F8B8D", cover:"p1.webp", file:"https://drive.google.com/file/d/1zi0jOBhTeUSUaU0eqnnbcpdj6POoBcF7/view?usp=drivesdk", type:"pdf"},
+    {category:"Kids Learning", title:"Arctic Animals Coloring Book",         price:249, oldPrice:699, color:"#0F8B8D", cover:"p1.webp", file:"https://drive.google.com/file/d/1zi0jOBhTeUSUaU0eqnnbcpdj6POoBcF7/view?usp=drivesdk", type:"pdf"},
   //{category:"Self-help", title:"Quiet Confidence",       price:499, oldPrice:749, color:"#7A4FD1", cover:"", file:"https://example.com/quiet-confidence.pdf", type:"pdf"},
-    {category:"Kids Learning", title:"Wild Animals Coloring Book",       price:299, oldPrice:649, color:"#7A4FD1", cover:"p2.webp", file:"https://drive.google.com/file/d/1N9C_5UCqydRvN0NLy8j6kBdRbjcdjjGA/view?usp=drivesdk", type:"pdf"},
+    {category:"Kids Learning", title:"Wild Animals Coloring Book",       price:249, oldPrice:649, color:"#7A4FD1", cover:"p2.webp", file:"https://drive.google.com/file/d/1N9C_5UCqydRvN0NLy8j6kBdRbjcdjjGA/view?usp=drivesdk", type:"pdf"},
   //{category:"Kids",      title:"Dino Coloring Adventure",price:399, oldPrice:599, color:"#E5472F", cover:"", file:"https://example.com/dino-coloring.pdf", type:"pdf"},
-    {category:"Kids Learning",      title:"Animal Alphabet Coloring Book",price:399, oldPrice:599, color:"#E5472F", cover:"p3.webp", file:"https://drive.google.com/file/d/1_T2oHV3xoURD6cMgWooT-5EseZ5mi2xm/view?usp=drivesdk", type:"pdf"},
+    {category:"Kids Learning",      title:"Animal Alphabet Coloring Book",price:299, oldPrice:699, color:"#E5472F", cover:"p3.webp", file:"https://drive.google.com/file/d/1_T2oHV3xoURD6cMgWooT-5EseZ5mi2xm/view?usp=drivesdk", type:"pdf"},
   //{category:"Kids",      title:"Ocean Friends Coloring", price:399, oldPrice:549, color:"#1B7BD6", cover:"", file:"https://example.com/ocean-friends.pdf", type:"pdf"},
-    {category:"Kids Learning",      title:"Farm Animals Coloring Book", price:299, oldPrice:549, color:"#1B7BD6", cover:"p4.webp", file:"https://drive.google.com/file/d/1IK8kLFy2QT5O0YI2nflt3AQYqXpB_2Eg/view?usp=drivesdk", type:"pdf"},
+    {category:"Kids Learning",      title:"Farm Animals Coloring Book", price:149, oldPrice:549, color:"#1B7BD6", cover:"p4.webp", file:"https://drive.google.com/file/d/1IK8kLFy2QT5O0YI2nflt3AQYqXpB_2Eg/view?usp=drivesdk", type:"pdf"},
   //{category:"Business",  title:"Side Hustle Playbook",   price:599, oldPrice:999, color:"#10223A", cover:"", file:"https://example.com/side-hustle.pdf", type:"pdf"},
-  //{category:"Business",  title:"Email List in 30 Days",  price:599, oldPrice:899, color:"#B8650A", cover:"", file:"https://example.com/email-list.pdf", type:"pdf"},
+  {category:"Reading",  title:"Rashi Bhavishya(H)Jan 2027",  price:199, oldPrice:499, color:"#B8650A", cover:"p5.webp", file:"https://drive.google.com/file/d/1Hr9PkrRR8rZZP_ivKxZfqnaQIQGfzN76/view?usp=drivesdk", type:"pdf"},
   //{category:"Wellness",  title:"Meal Prep Made Simple",  price:449, oldPrice:699, color:"#4C9A2A", cover:"", file:"https://example.com/meal-prep.pdf", type:"pdf"},
-  //{category:"Wellness",  title:"Sleep Better Tonight",   price:449, oldPrice:649, color:"#3A4C8A", cover:"", file:"https://example.com/sleep-better.pdf", type:"pdf"}
+  {category:"Reading",  title:"Rashi Bhavishya(E) Jan 2027",   price:199, oldPrice:499, color:"#3A4C8A", cover:"p8.webp", file:"https://drive.google.com/file/d/1gwpjbR3JhQqZFZm0L3ypkkG34I08vFJc/view?usp=drivesdk", type:"pdf"}
   ],
 
   /* (4) BIG BOOK AT THE TOP OF THE PAGE  <-- EDIT HERE (name + thumbnail) */
-  HERO:{ badge:"Bestseller", line1:"Arctic Animals", line2:"Coloring Book", tagline:"A calm plan for a clearer year",
-         cover:"p1.webp" },  
+  HERO:{ badge:"Bestseller", line1:"राशि भविष्य जनवरी २०२७", line2:"संपूर्ण मासिक राशिफल", tagline:"Available in both Hindi snd English",
+         cover:"P6.webp" },  
     // cover: image file or link; "" = use the coloured cover
 
   /* (5) DOWNLOAD LINKS FOR THE PRICING-CARD PRODUCTS  <-- EDIT HERE (names must match the card titles) */
@@ -379,7 +379,7 @@ const CONFIG={
   DEFAULT_DOWNLOAD_LINK:"https://example.com/your-ebook.pdf",   // used only if a link is missing*/
 
   CURRENCY_SYMBOL:"₹",
-  PROMO_CODES:{ "EXPRESS25":0.25 },      // code : discount (0.10 = 10% off)
+  PROMO_CODES:{ "EXPRESS15":0.15 },      // code : discount (0.10 = 10% off)
   SUPPORT_EMAIL:"pdmr6211@gmail.com",  // <-- EDIT HERE
 
   /* (6) PAYMENT CONFIRMATION BY ADMIN  <-- EDIT HERE
@@ -502,7 +502,7 @@ $('#close').onclick=closeM;$('#done').onclick=closeM;modal.onclick=e=>{if(e.targ
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
 $('#cc').oninput=calc;
 $$('[data-pm]').forEach(b=>b.onclick=()=>setPM(b.dataset.pm));
-$('#upiAny').onclick=()=>{if(valid())openUPI(upiLink('upi://pay?',CONFIG.UPI_ID,CONFIG.PAYEE_NAME,true))};
+/*$('#upiAny').onclick=()=>{if(valid())openUPI(upiLink('upi://pay?',CONFIG.UPI_ID,CONFIG.PAYEE_NAME,true))};*/
 $$('[data-app]').forEach(b=>b.onclick=()=>{if(valid())openUPI(upiLink(b.dataset.app,CONFIG.UPI_ID,CONFIG.PAYEE_NAME,true))});
 /* admin payment confirmation */
 function h53(str){let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0,c;i<str.length;i++){c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}
